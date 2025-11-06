@@ -1,6 +1,38 @@
-# Getting Started with Create React App
+# 📚 Teste de Vocabulário 🧠
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um aplicativo interativo para testar seu conhecimento de vocabulário! Desenvolvido em React com design moderno e interface intuitiva.
+
+## ✨ Como Funciona
+
+1. **📝 Insira um JSON**: Cole um JSON com tema e lista de palavras
+2. **🎲 Sistema Escolhe**: O app seleciona automaticamente 10 palavras aleatórias
+3. **🧠 Teste-se**: Para cada palavra, clique em "ACERTO" (se conhece) ou "NÃO SEI"
+4. **📊 Veja Resultado**: Confira quantas palavras você conhecia e seu percentual
+
+## 🚀 Como Executar
+
+```bash
+npm install
+npm start
+```
+
+Acesse: http://localhost:3000
+
+## 📝 Formato do JSON
+
+```json
+{
+  "theme": "Nome do Tema",
+  "words": ["Palavra1", "Palavra2", "Palavra3", "..."]
+}
+```
+
+## 🎯 Exemplos Incluídos
+
+- **Países**: Teste seus conhecimentos geográficos
+- **Tecnologia**: Termos técnicos e conceitos modernos
+
+**Descubra quantas palavras você realmente conhece! 🚀📚**
 
 ## Available Scripts
 
